@@ -73,6 +73,7 @@ import { ref, onMounted, computed } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { createBook, updateBook, getBook, deleteBook } from '../api/BookApi.js'
 import { GENRES } from '../genres.js'
+import { apiErrorMessage } from '../api/axios'
 
 const route = useRoute()
 const router = useRouter()
@@ -93,7 +94,7 @@ const error = ref('')
 const saving = ref(false)
 
 // Shows the message from the backend if there is one
-const errorMessage = (err, fallback) => err.response?.data?.message || fallback
+const errorMessage = apiErrorMessage
 
 const updatePreview = () => {
   previewUrl.value = book.value.coverImageUrl || ''

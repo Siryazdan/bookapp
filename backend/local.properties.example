@@ -1,0 +1,6 @@
+# Copy this file to "local.properties" (same folder) and fill in your values.
+# local.properties is git-ignored, so your password never ends up in the repo.
+DB_PASSWORD=your_mysql_password
+# DB_USERNAME=root
+# DB_URL=jdbc:mysql://localhost:3306/bookapp?useSSL=false&allowPublicKeyRetrieval=true&createDatabaseIfNotExist=true
+# JWT_SECRET=your_own_base64_key_at_least_32_bytes

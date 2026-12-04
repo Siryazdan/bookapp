@@ -30,3 +30,10 @@ instance.interceptors.response.use(
 )
 
 export default instance
+
+// Turn an API error into a message for the user.
+// No response at all means the backend is down or unreachable.
+export function apiErrorMessage(err, fallback) {
+    if (!err.response) return 'Cannot reach the server. Please make sure the backend is running.'
+    return err.response.data?.message || fallback
+}

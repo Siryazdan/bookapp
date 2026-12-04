@@ -1,7 +1,7 @@
 <template>
   <nav class="bg-white text-black dark:bg-gray-900 dark:text-white transition-colors duration-300 shadow-md py-4 px-6 flex justify-between items-center">
     <!-- Logo or App Name -->
-    <router-link to="/books" class="text-xl font-bold text-blue-600 hover:text-blue-800">
+    <router-link to="/" class="text-xl font-bold text-blue-600 hover:text-blue-800">
       BookApp
     </router-link>
 
